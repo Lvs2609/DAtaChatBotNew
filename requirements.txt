@@ -1,0 +1,16 @@
+crewai==0.30.11
+crewai-tools
+qdrant-client==1.9.0
+sentence-transformers==2.6.1
+transformers==4.36.2
+python-dotenv==1.0.1
+langchain==0.1.16
+langchain-groq==0.1.0
+pyvi
+fastapi 
+uvicorn
+crewai[memory]
+asyncpg
+pyjwt
+bcrypt
+rank-bm25
